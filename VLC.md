@@ -15,10 +15,11 @@ Vlc comes standard with a built in http interface, this needs to be activated be
 ```
 **Linux**
 ```
-          Same as above, directory is mostly at /usr/share/vlc/http , the interface can also be started from the command line see.
+          Same as above, directory is mostly at /usr/share/vlc/lua/http/.hosts 
+          The interface can also be started from the command line if you just have a remote access to this machine : cvlc -I http --http-port 8080
 ```
 
-There is no password used so security happens thru a **.host** file that only allows access from hosts in the file("/usr/share/vlc/http/.hosts" for linux) or ("%PROGRAMFILES%\VideoLAN\VLC\http\.hosts" for Windows).
+There is no password used so security happens thru a **.host** file that only allows access from hosts in the file("/usr/share/vlc/lua/http/.hosts" for linux) or ("%PROGRAMFILES%\VideoLAN\VLC\http\.hosts" for Windows).
  
 Here you have to make sure the ip adress of your ampache server is included or uncommented. 
 
